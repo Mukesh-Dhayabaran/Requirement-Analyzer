@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Requirement Analyzer</title>
+    <meta
+      name="description"
+      content="Capture client requirements live during a meeting, analyze them with AI, and generate a ready-to-use developer prompt."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Instant theme sync script before first render to eliminate any flash or desync -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('req_analyzer_theme');
+          var isDark =
+            saved !== null
+              ? saved === 'dark'
+              : window.matchMedia &&
+                window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-D-uUcFw0.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Cm-QexsT.css">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-[#0b0f17] dark:text-slate-100 min-h-screen">
+    <div id="root"></div>
+  </body>
+</html>
