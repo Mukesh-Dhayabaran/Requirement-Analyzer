@@ -8,6 +8,7 @@ import ErrorBanner from './components/common/ErrorBanner'
 
 const TECH_STACK_STORAGE_KEY = 'req_analyzer_tech_stack'
 const THEME_STORAGE_KEY = 'req_analyzer_theme'
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://requirement-analyzer.onrender.com'
 
 const DEFAULT_TECH_STACK = {
   frontend: '',
@@ -226,7 +227,7 @@ export default function App() {
     let gatheredText = ''
 
     try {
-      const response = await fetch('/analyze-stream', {
+      const response = await fetch(`${API_BASE_URL}/analyze-stream`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
@@ -326,7 +327,7 @@ export default function App() {
     let gatheredPromptText = ''
 
     try {
-      const response = await fetch('/generate-prompt-stream', {
+      const response = await fetch(`${API_BASE_URL}/generate-prompt-stream`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
